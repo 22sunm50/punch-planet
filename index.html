@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Detailed Audio Visualizer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <div class="bg-cool-yellow text-white w-full h-full overflow-hidden">
+    <div class="grid grid-cols-1 grid-rows-1 w-screen h-screen p-4">
+      <div id="app" class="z-10 col-start-1 row-start-1"></div>
+
+      <div
+        class="absolute top-0 left-0 font-unifont-ex text-2xl bg-cool-red px-2 py-1 text-center"
+      >
+        X
+      </div>
+
+      <div
+        class="text-4xl bg-cool-blue font-unifont-ex col-start-1 row-start-1 flex items-start justify-start"
+      ></div>
+
+      <div
+        id="CLICKME"
+        class="z-0 col-start-1 row-start-1 flex items-start justify-end pointer-events-auto cursor-pointer"
+      >
+        <div
+          class="gap-0 text-5xl font-unifont-ex text-cool-lighter-blue z-20 flex flex-col items-start select-none"
+          style="writing-mode: vertical-lr; text-orientation: upright"
+        >
+          <div>
+            P<span class="text-cool-yellow">U</span>N<span
+              class="text-cool-yellow"
+              >C</span
+            >H
+          </div>
+          <div>
+            P<span class="text-cool-yellow">L</span
+            ><span class="text-cool-yellow">A</span>NET
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fixed bottom-4 left-0 w-full overflow-hidden">
+      <div
+        class="animate-marquee inline-block whitespace-nowrap text-xl text-cool-yellow font-unifont-ex py-2"
+      >
+        こんにちは！！！
+        これは美しさのためだけのスクロールテキストです。Unifontexはとてもスタイリッシュでクールじゃないですか？
+        とにかく、さようなら！！
+        絶対に止まらないスクロールテキストがここにあります。心に響くリズム、未来への道標、そして魅惑の芸術！
+        このテキストは永遠に流れ続けます。素晴らしい美学と共に、次々と新しい言葉が現れ、消えていきます。
+        これは単なるデモではなく、感性を刺激するアートです。さらに、笑いと感動をお届けします。どうかこの美しい流れをお楽しみください！！
+      </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+  </div>
+</html>

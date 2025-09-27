@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* FONTS */
+/* import a otf file */
+@font-face {
+  font-family: "RaglanPunch";
+  src: url("/RaglanPunch.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "UnifontEX";
+  src: url("/UnifontEX.ttf") format("truetype");
+}
+
+@theme {
+  --font-raglan-punch: "RaglanPunch", sans-serif;
+  --font-unifont-ex: "UnifontEX", sans-serif;
+
+  --color-cool-blue: #3797a4;
+  --color-cool-yellow: #fcf876;
+  --color-cool-lighter-blue: #8ccbbe;
+  --color-cool-gray: #e4e4e4;
+  --color-cool-red: #721817;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+html,
+body,
+#app {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100%;
+  height: 100%;
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1 !important;
+}
+
+.dg.ac {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1000 !important;
+}
